@@ -1,5 +1,9 @@
 # express-view-switcher
 
+[![Release][image-release]][link-release]
+[![Node.js version][image-engine]][link-engine]
+[![License][image-license]][link-license]
+
 switch the view root directory per request
 
 * [English](README.md)
@@ -173,3 +177,10 @@ MIT License
 ## Copyright
 
 &copy; 2017 shimataro
+
+[image-release]: https://img.shields.io/github/release/shimataro/maylily.svg
+[link-release]: https://github.com/shimataro/maylily/releases
+[image-engine]: https://img.shields.io/node/v/adjuster.svg
+[link-engine]: https://nodejs.org/
+[image-license]: https://img.shields.io/github/license/shimataro/maylily.svg
+[link-license]: ./LICENSE
