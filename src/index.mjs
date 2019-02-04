@@ -4,7 +4,7 @@ import path from "path";
 import fs from "fs";
 import util from "util";
 
-// TODO: use fs.promises on Node.js v10
+// use fs.promises on Node.js v10
 const access = util.promisify(fs.access);
 
 // root directory keys for view engine
