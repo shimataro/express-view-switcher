@@ -34,7 +34,7 @@
     "lint:md": "markdownlint . --ignore ./node_modules",
     "lint:yaml": "yamllint .*.yml *.yml --ignore=node_modules/**/*.yml --ignore=node_modules/**/*.yaml",
     "postinstall": "npm run build",
-    "check-updates": "ncu -x npm-check-updates,markdownlint-cli"
+    "check-updates": "ncu -x npm-check-updates,markdownlint-cli,eslint"
   },
   "dependencies": {
     "@babel/cli": "7.5.5",
@@ -48,7 +48,7 @@
   "devDependencies": {
     "@types/express": "4.17.0",
     "babel-eslint": "10.0.2",
-    "eslint": "6.0.1",
+    "eslint": "5.16.0",
     "eslint-plugin-import": "2.18.2",
     "markdownlint-cli": "0.15.0",
     "npm-check-updates": "^2",
