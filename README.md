@@ -174,13 +174,9 @@ function _getDeviceCandidates(req)
 }
 ```
 
-## License
+## Changelog
 
-MIT License
-
-## Copyright
-
-&copy; 2017 shimataro
+See [CHANGELOG.md](CHANGELOG.md).
 
 [image-build-windows]: https://github.com/shimataro/express-view-switcher/workflows/Windows/badge.svg
 [link-build-windows]: https://github.com/shimataro/express-view-switcher
