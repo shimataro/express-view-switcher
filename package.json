@@ -33,7 +33,6 @@
     "lint:es": "eslint ./src --ext .mjs",
     "lint:md": "markdownlint . --ignore ./node_modules",
     "lint:yaml": "yamllint .*.yml *.yml --ignore=node_modules/**/*.yml --ignore=node_modules/**/*.yaml",
-    "postinstall": "npm run build",
     "check-updates": "ncu -x npm-check-updates,markdownlint-cli,eslint"
   },
   "dependencies": {
